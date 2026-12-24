@@ -11,10 +11,15 @@ Projetos práticos de estudo em Java para aplicar lógica de programação, entr
 | [Caixa eletrônico](caixa-eletronico/Main.java) | Simulação de saque e depósito com validação de saldo e valores. |
 | [Simulador de lanchonete](simulador-lanchonete/Main.java) | Atendimento simples com cardápio e seleção de itens. |
 
+| [Boletim do aluno](boletim-aluno/Main.java) | Calcula a média de três notas e informa a situação do aluno conforme média e frequência. |
+| [Calculadora de IMC](calculadora-imc/Main.java) | Calcula o índice de massa corporal a partir de peso e altura e exibe uma classificação por faixas. Exemplo educacional, não diagnóstico. |
+
 ## Tecnologias e conceitos
 
 - Java
 - Scanner e entrada de dados
+- Métodos estáticos e tratamento de exceções
+- Locale e formatação de números
 - Condicionais e switch
 - Operações matemáticas e validação de valores
 
@@ -26,5 +31,7 @@ Instale um JDK moderno (Java 17 ou superior). Entre na pasta do projeto desejado
 javac Main.java
 java Main
 ```
+
+Na calculadora de IMC, use ponto como separador decimal (por exemplo, 1.75), pois a entrada usa Locale.US.
 
 Os projetos são independentes e utilizam a classe `Main`.
