@@ -10,7 +10,6 @@ Projetos práticos de estudo em Java para aplicar lógica de programação, entr
 | [Conversor de moedas](conversor-moedas/Main.java) | Conversão de reais para dólares ou ienes com cotações fixas ilustrativas. |
 | [Caixa eletrônico](caixa-eletronico/Main.java) | Simulação de saque e depósito com validação de saldo e valores. |
 | [Simulador de lanchonete](simulador-lanchonete/Main.java) | Atendimento simples com cardápio e seleção de itens. |
-
 | [Boletim do aluno](boletim-aluno/Main.java) | Calcula a média de três notas e informa a situação do aluno conforme média e frequência. |
 | [Calculadora de IMC](calculadora-imc/Main.java) | Calcula o índice de massa corporal a partir de peso e altura e exibe uma classificação por faixas. Exemplo educacional, não diagnóstico. |
 
