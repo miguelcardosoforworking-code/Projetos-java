@@ -13,10 +13,13 @@ Projetos práticos de estudo em Java para aplicar lógica de programação, entr
 | [Boletim do aluno](boletim-aluno/Main.java) | Calcula a média de três notas e informa a situação do aluno conforme média e frequência. |
 | [Calculadora de IMC](calculadora-imc/Main.java) | Calcula o índice de massa corporal a partir de peso e altura e exibe uma classificação por faixas. Exemplo educacional, não diagnóstico. |
 
+| [Simulador de juros compostos](simulador-juros-compostos/Main.java) | Simula a evolução mensal de um saldo com taxa fixa de 1% ao mês e exibe o valor acumulado. |
+
 ## Tecnologias e conceitos
 
 - Java
 - Scanner e entrada de dados
+- Laço `for` e atualização acumulativa de saldo
 - Métodos estáticos e tratamento de exceções
 - Locale e formatação de números
 - Condicionais e switch
