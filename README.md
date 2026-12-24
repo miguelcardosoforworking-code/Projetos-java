@@ -14,9 +14,12 @@ Projetos práticos de estudo em Java para aplicar lógica de programação, entr
 | [Calculadora de IMC](calculadora-imc/Main.java) | Calcula o índice de massa corporal a partir de peso e altura e exibe uma classificação por faixas. Exemplo educacional, não diagnóstico. |
 | [Simulador de juros compostos](simulador-juros-compostos/Main.java) | Simula a evolução mensal de um saldo com taxa fixa de 1% ao mês e exibe o valor acumulado. |
 
+| [Validador de senhas](validador-senhas/Main.java) | Verifica tamanho mínimo, letras maiúsculas e minúsculas e números, indicando requisitos pendentes. |
+
 ## Tecnologias e conceitos
 
 - Java
+- Métodos da classe Character e laços while
 - Scanner e entrada de dados
 - Laço `for` e atualização acumulativa de saldo
 - Métodos estáticos e tratamento de exceções
